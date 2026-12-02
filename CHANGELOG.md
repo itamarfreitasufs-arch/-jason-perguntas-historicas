@@ -1,5 +1,12 @@
 # Histórico de desenvolvimento
 
+## Não publicado — 2 de dezembro de 2026
+
+Documentação, sem mudança de método e sem novos ensaios.
+
+- Acrescenta `fundamentacao.md`: correspondências teóricas propostas para cada operação, com estatuto e nível de acesso. Todas as obras constam como não lidas nesta preparação; o protocolo continua autoral.
+- README aponta para o novo arquivo; manifesto de hashes regenerado.
+
 ## 0.5.5 — 11 de novembro de 2026 — experimental
 
 Correção editorial, sem mudança de método e sem novos ensaios.
