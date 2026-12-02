@@ -14,6 +14,8 @@ Anexar instruções permite usá-las naquela conversa; não garante instalação
 
 Veja [COMO_USAR.md](COMO_USAR.md) para os comandos prontos e [protocolo.md](protocolo.md) para o texto metodológico sem o cabeçalho de distribuição.
 
+[fundamentacao.md](fundamentacao.md) relaciona cada operação a tradições da lógica das perguntas, da história e da linguística, com o estatuto (âncora, adaptação, síntese ou autoral) e o nível de acesso a cada obra. As correspondências são propostas e não foram verificadas.
+
 ## Dois módulos
 
 - **Módulo 1:** examinar lacuna, resposta congruente, precisão, unidade e pressuposições; revisar a central antes de sugerir secundárias; declarar mudanças de alcance.
