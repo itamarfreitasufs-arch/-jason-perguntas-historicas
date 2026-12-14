@@ -2,6 +2,8 @@
 
 Protocolo de **Itamar Freitas**, versão **0.5.5 experimental**, de 11 de novembro de 2026 (correção editorial da 0.5.4, de 5 de novembro de 2026), preparado com assistência de IA.
 
+Parte do [IAEduca](https://iaeduca.online/), tarefa "Pôr a pergunta à prova".
+
 A Jason revisa perguntas históricas, sugere questões secundárias quando úteis e examina a correspondência entre o que uma pesquisa pergunta e o que apresenta como resposta. Serve à autoavaliação de estudantes, à orientação e a pareceres de banca. Manter uma pergunta adequada é um resultado legítimo.
 
 ## Experimente em uma conversa
