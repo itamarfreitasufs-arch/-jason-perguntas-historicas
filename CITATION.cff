@@ -6,4 +6,7 @@ authors:
   - family-names: "Freitas"
     given-names: "Itamar"
     affiliation: "Universidade Federal de Sergipe"
+    orcid: "https://orcid.org/0000-0002-0605-7214"
 license: CC-BY-4.0
+type: software
+repository-code: "https://github.com/itamarfreitasufs-arch/-jason-perguntas-historicas"
